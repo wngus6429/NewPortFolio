@@ -1,0 +1,52 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1400"
+  height="700"
+  viewBox="0 0 1400 700"
+>
+  <defs>
+    <filter id="warp">
+      <feTurbulence
+        type="fractalNoise"
+        baseFrequency=".009 .025"
+        numOctaves="3"
+        seed="8"
+        result="noise"
+      />
+      <feDisplacementMap
+        in="SourceGraphic"
+        in2="noise"
+        scale="55"
+        xChannelSelector="R"
+        yChannelSelector="G"
+      />
+    </filter>
+    <linearGradient id="vein">
+      <stop stop-color="#9bb5a2" stop-opacity="0" />
+      <stop offset=".4" stop-color="#b5c9ba" stop-opacity=".4" />
+      <stop offset="1" stop-color="#829a8a" stop-opacity=".06" />
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#vein)" filter="url(#warp)">
+    <path
+      d="M-80 620C250 610 180 410 460 420S740 120 1040 180 1220-40 1480-10"
+      stroke-width="2"
+    />
+    <path
+      d="M-50 647C230 625 200 440 460 430S750 144 1040 194 1260-20 1480 15"
+      stroke-width=".7"
+    />
+    <path
+      d="M260 750C400 630 320 570 480 420S550 170 850-50"
+      stroke-width="1"
+    />
+    <path
+      d="M820 800C880 540 1190 530 1050 180S1160-60 1290-90"
+      stroke-width="1.5"
+    />
+    <path
+      d="M810 800C860 550 1170 520 1040 200S1140-80 1290-90"
+      stroke-width=".6"
+    />
+  </g>
+</svg>

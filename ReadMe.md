@@ -1,12 +1,32 @@
-<!-- @format -->
+# Park Juhyun — Portfolio
 
-# This My PortFolio
+박주현의 개인 포트폴리오. 흑색 대리석, 실버 타이포그래피, 옅은 민트 포인트를 사용한 반응형 정적 사이트입니다.
 
-- Using HTML
-- Using CSS
-- Using JavaScript
-- Using FontAwesome
-- Using Canva.com
-- Using Google Fonts
+## 실행
 
-- Using Visual Studio Code
+빌드나 패키지 설치 없이 `index.html`을 열 수 있습니다. 로컬 HTTP 미리보기:
+
+```powershell
+python -u -m http.server 0 --bind 127.0.0.1
+```
+
+터미널에 출력되는 `http://127.0.0.1:포트번호/`를 엽니다. 포트 `0`은 사용 가능한 포트를 자동 선택하므로 Windows의 예약 포트 충돌을 피할 수 있습니다. 루트 파일과 `image/`를 그대로 GitHub Pages 등 정적 호스팅에 사용할 수 있습니다.
+
+## 구성
+
+- `index.html`: 일본어 기본 콘텐츠, `data-ko` 한국어 번역, 프로젝트와 경력
+- `style.css`: 다크 대리석 디자인, 반응형 레이아웃, 인쇄 및 모션 감소 대응
+- `main.js`: 언어 전환, 모바일 메뉴, 키보드 탐색 가능한 아키텍처 탭, 이메일 복사
+- `image/monolith.svg`, `image/marble-veins.svg`, `image/monogram.svg`: 외부 서비스에 의존하지 않는 벡터 그래픽
+
+Study-Board를 대표 프로젝트로 소개합니다. 실제 저장소의 Next.js / NestJS 구성, Board 모듈의 Ports & Adapters, 트랜잭션과 비관적 잠금, Socket.IO 및 상태 관리 구조를 근거로 작성했습니다. AWS 구성은 배포 완료 이력이 아닌 **배포 아키텍처 설계안**으로 구분합니다.
+
+AWS Certified Solutions Architect – Professional 취득일은 사용자의 “11월 취득” 설명과 작업 시점(2026년 12월)을 기준으로 **2026년 11월**로 반영했습니다. 자격 검증 URL은 제공되지 않아 임의로 만들지 않았습니다.
+
+기존 경력 자료로 확인되는 2019–2022년 경험을 요약했습니다. 확인되지 않은 최신 재직 상태, 성과 수치나 운영 실적은 추가하지 않았습니다. 기존 개인 프로젝트 전체는 GitHub 저장소 목록으로 연결됩니다.
+
+## 콘텐츠 수정
+
+일본어는 각 요소의 본문, 한국어는 같은 요소의 `data-ko` 속성을 수정합니다. 접근성 이름은 `aria-label`과 `data-ko-label`에 있습니다. 선택한 언어는 브라우저에 저장하며, JavaScript가 없어도 기본 콘텐츠와 탐색 링크를 이용할 수 있습니다.
+
+외부 폰트·아이콘 CDN과 런타임 패키지 의존성이 없습니다. 일본어/한국어 시스템 폰트를 사용합니다.

@@ -1,0 +1,248 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="720"
+  height="720"
+  viewBox="0 0 720 720"
+  fill="none"
+>
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="#7aab8c" stop-opacity=".13" />
+      <stop offset="1" stop-color="#142119" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient
+      id="front"
+      x1="250"
+      y1="230"
+      x2="420"
+      y2="560"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#3b4540" />
+      <stop offset=".4" stop-color="#19231e" />
+      <stop offset="1" stop-color="#0d1511" />
+    </linearGradient>
+    <linearGradient
+      id="side"
+      x1="430"
+      y1="280"
+      x2="560"
+      y2="480"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#25352b" />
+      <stop offset="1" stop-color="#0c140f" />
+    </linearGradient>
+    <linearGradient
+      id="top"
+      x1="360"
+      y1="150"
+      x2="450"
+      y2="300"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#7d9382" />
+      <stop offset=".5" stop-color="#3b4b40" />
+      <stop offset="1" stop-color="#17291d" />
+    </linearGradient>
+    <linearGradient
+      id="edge"
+      x1="200"
+      y1="180"
+      x2="520"
+      y2="510"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#c7e5d0" stop-opacity=".3" />
+      <stop offset=".4" stop-color="#d7f7df" />
+      <stop offset="1" stop-color="#5a8267" stop-opacity=".2" />
+    </linearGradient>
+    <linearGradient
+      id="ring"
+      x1="140"
+      y1="100"
+      x2="600"
+      y2="510"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#7b9f85" stop-opacity=".12" />
+      <stop offset=".45" stop-color="#a2c6ae" stop-opacity=".7" />
+      <stop offset="1" stop-color="#344e3c" stop-opacity=".1" />
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence
+        type="fractalNoise"
+        baseFrequency=".72"
+        numOctaves="3"
+        seed="3"
+        stitchTiles="stitch"
+      />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".09" />
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light" />
+    </filter>
+    <filter id="warp">
+      <feTurbulence
+        type="fractalNoise"
+        baseFrequency=".016 .04"
+        numOctaves="3"
+        seed="7"
+        result="noise"
+      />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="33" />
+    </filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" /></filter>
+    <filter id="shadow"><feGaussianBlur stdDeviation="15" /></filter>
+    <clipPath id="frontClip">
+      <path d="M219 239 420 316V552L219 471Z" />
+    </clipPath>
+    <clipPath id="topClip">
+      <path d="m219 239 147-85 201 76-147 86Z" />
+    </clipPath>
+    <clipPath id="sideClip"><path d="m420 316 147-86v238l-147 84Z" /></clipPath>
+  </defs>
+  <circle cx="395" cy="350" r="310" fill="url(#halo)" />
+  <g stroke="#759781" stroke-opacity=".1" stroke-width=".7">
+    <path
+      d="m76 508 348-202 283 162M84 548l348-202 283 162M130 574l348-202 229 132M176 600l348-202 183 106M221 627l348-202 138 79M270 653l348-202 89 53"
+    />
+    <path
+      d="m70 510 279 162M119 482l319 184M168 454l319 184M217 426l319 184M266 398l319 184M315 370l319 184M364 342l319 184"
+    />
+  </g>
+  <ellipse
+    cx="394"
+    cy="552"
+    rx="173"
+    ry="51"
+    fill="#000"
+    opacity=".65"
+    filter="url(#shadow)"
+  />
+  <ellipse
+    cx="393"
+    cy="345"
+    rx="220"
+    ry="248"
+    transform="rotate(-28 393 345)"
+    stroke="url(#ring)"
+    stroke-width=".9"
+  />
+  <ellipse
+    cx="393"
+    cy="345"
+    rx="232"
+    ry="260"
+    transform="rotate(-28 393 345)"
+    stroke="#8aae95"
+    stroke-opacity=".1"
+    stroke-width=".5"
+  />
+  <path
+    d="m211 496 209 84 156-91v17l-156 91-209-84Z"
+    fill="#18251c"
+    stroke="#73947b"
+    stroke-opacity=".25"
+  />
+  <path
+    d="m211 496 156-91 209 84-156 91Z"
+    fill="#1e2c22"
+    stroke="#789781"
+    stroke-opacity=".4"
+  />
+  <path d="m219 239 147-85 201 76-147 86Z" fill="url(#top)" />
+  <path d="M219 239 420 316V552L219 471Z" fill="url(#front)" />
+  <path d="m420 316 147-86v238l-147 84Z" fill="url(#side)" />
+  <g clip-path="url(#frontClip)">
+    <path
+      d="M219 239 420 316V552L219 471Z"
+      fill="url(#front)"
+      filter="url(#grain)"
+    />
+    <g filter="url(#warp)">
+      <path
+        d="M181 232c67 39 4 98 88 114s44 92 108 85 62 33 67 86M200 218c67 39 4 98 88 114s44 92 108 85 62 33 67 86"
+        stroke="#a7b9ac"
+        stroke-opacity=".33"
+        stroke-width="1.5"
+      />
+      <path
+        d="M184 236c67 39 4 98 88 114s44 92 108 85 62 33 67 86"
+        stroke="#c0cfc2"
+        stroke-opacity=".45"
+        stroke-width=".5"
+      />
+      <path
+        d="M206 547c57-70 20-93 73-120s38-57 71-77 70-39 63-87M199 538c57-70 20-93 73-120s38-57 71-77 70-39 63-87"
+        stroke="#9faea0"
+        stroke-opacity=".22"
+        stroke-width="1.1"
+      />
+      <path
+        d="M171 278c85 12 51 81 122 82s22 35 90 46 49 34 79 58"
+        stroke="#647c6d"
+        stroke-opacity=".35"
+        stroke-width="11"
+      />
+    </g>
+  </g>
+  <g clip-path="url(#topClip)" filter="url(#warp)" stroke="#c3d2c3">
+    <path
+      d="M217 204c61 35 106-12 152 22s108-1 159 33M240 180c75 49 87-2 151 29s107-10 166 24"
+      stroke-opacity=".28"
+      stroke-width="1.2"
+    />
+    <path
+      d="M220 209c61 35 106-12 152 22s108-1 159 33"
+      stroke-opacity=".38"
+      stroke-width=".5"
+    />
+  </g>
+  <g clip-path="url(#sideClip)" filter="url(#warp)" stroke="#9caf9e">
+    <path
+      d="M412 398c67 0 47-60 101-70s30-74 76-81M410 407c67 0 47-60 101-70s30-74 76-81M403 537c15-24 50-11 72-44s47-24 68-52 23-14 48-38"
+      stroke-opacity=".24"
+      stroke-width="1"
+    />
+  </g>
+  <path
+    d="m219 239 147-85 201 76v238l-147 84-201-81Z"
+    stroke="#9ab5a1"
+    stroke-opacity=".25"
+  />
+  <path
+    d="m219 239 201 77 147-86M420 316v236"
+    stroke="url(#edge)"
+    stroke-width="1.2"
+  />
+  <path
+    d="m219 269 201 77 147-86"
+    stroke="#bbebcc"
+    stroke-width="1.5"
+    filter="url(#glow)"
+  />
+  <path d="m219 269 201 77 147-86" stroke="#c9f2d5" stroke-width="1.2" />
+  <path d="m219 275 201 77 147-86" stroke="#101c14" stroke-width="5" />
+  <path
+    d="m219 280 201 77 147-86"
+    stroke="#a0c5aa"
+    stroke-opacity=".4"
+    stroke-width=".6"
+  />
+  <path d="m420 552 147-84" stroke="#95b79e" stroke-opacity=".6" />
+  <path
+    d="M198 202v-20h20M580 484v20h-20"
+    stroke="#bfdcc7"
+    stroke-opacity=".6"
+  />
+  <circle cx="190" cy="188" r="3" fill="#b9d8c1" />
+  <path
+    d="M190 188h-49v-48M571 448h62v28"
+    stroke="#8eac97"
+    stroke-opacity=".45"
+    stroke-width=".7"
+  />
+  <circle cx="571" cy="448" r="2.5" fill="#8eac97" />
+</svg>
